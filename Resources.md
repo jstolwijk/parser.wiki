@@ -9,3 +9,7 @@ https://en.wikipedia.org/wiki/Deterministic_finite_automaton
 https://www.uu.nl/en/research/software-systems/software-technology/software
 
 https://softwareengineering.stackexchange.com/questions/338665/when-to-use-a-parser-combinator-when-to-use-a-parser-generator
+
+https://www-archive.mozilla.org/js/language/js20-1999-02-18/tokens
+
+https://en.wikipedia.org/wiki/Lexical_analysis
