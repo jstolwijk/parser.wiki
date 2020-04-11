@@ -13,3 +13,7 @@ https://softwareengineering.stackexchange.com/questions/338665/when-to-use-a-par
 https://www-archive.mozilla.org/js/language/js20-1999-02-18/tokens
 
 https://en.wikipedia.org/wiki/Lexical_analysis
+
+http://www.cse.chalmers.se/edu/year/2015/course/DAT150/lectures/
+
+http://www.cse.chalmers.se/edu/year/2015/course/DAT150/
